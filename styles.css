@@ -1,0 +1,331 @@
+/* Global Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* General Styles */
+html, body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* Footer */
+.footer {
+    margin-top: auto;
+    text-align: center;
+    background: #004aad;
+    color: white;
+    padding: 10px;
+    width: 100%;
+}
+
+/* Header Top Section */
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #004aad;
+    padding: 20px 0;
+}
+
+/* Logo Styling */
+.logo {
+    width: 120px;
+    height: auto;
+}
+
+/* System Title */
+.system-title {
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+    width: 100%;
+    margin: 0 auto; /* 👈 center horizontally */
+    padding: 10px 0;
+}
+
+/* Navigation Bar */
+nav {
+    background: #007bff;
+    width: 100%;
+    padding: 10px 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 0;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+nav ul li a:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* Special Style for Logout */
+.logout-link {
+    background-color: red;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+.logout-link:hover {
+    background-color: darkred;
+}
+
+/* Main Content Area */
+main {
+    background: white;
+    padding: 20px;
+    margin: 30px auto 10px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 1000px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+/* Headings */
+h1, h2 {
+    color: #004aad;
+    margin: 20px 0 10px;
+
+}
+
+/* Center the login form */
+.login-container {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding: 20px;
+    left:400px;
+    position: relative;
+}
+.register-box {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding: 20px;
+    left:500px;
+    position: relative;
+}
+
+.login-container h2 {
+    margin-bottom: 20px;
+}
+
+form {
+    width: 100%;
+    max-width: 400px; /* Limit the form width */
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Button Styling */
+button {
+    width: 100%; /* Ensure the button takes full width */
+    margin-top: 20px;
+}
+
+/* Error Messages */
+.error {
+    color: red;
+    font-weight: bold;
+    margin-top: 10px;
+    text-align: center;
+}
+
+/* For smaller screens, we can reduce the form's width */
+@media (max-width: 600px) {
+    form {
+        width: 90%;
+        max-width: 100%;
+    }
+}
+
+/* Forms */
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    background: white;
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+form label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+/* Button Styling */
+button {
+    background: #004aad;
+    color: yellow;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+    margin-top: 15px;
+    transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background: #003388;
+    transform: scale(1.05);
+}
+
+/* Success & Error Messages */
+p,
+.success {
+    color: green;
+    font-weight: bold;
+}
+
+.error {
+    color: red;
+    font-weight: bold;
+}
+
+/* Dahboard Content */
+.dashboard {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Sidesbar */
+.sidebar {
+    width: 250px;
+    background-color: #003366;
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    padding-top: 20px;
+}
+
+.sidebar ul{
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    padding: 15px;
+    text-align: center;
+}
+
+.sidebar ul li a {
+    text-decoration: none;
+    color: white;
+    display: black;
+    font-size: 16px;
+    transition: background 0.3s;
+}
+
+.sidebar ul li a:hover,
+.sidebar ul li a.active {
+    background-color: #007bff;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #007bff;
+    color: white;
+}
+
+/* Alerts */
+.alert {
+    background: #ffcc00;
+    color: black;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* Chart Styling */
+canvas {
+    margin-top: 20px;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .site-title {
+        font-size: 22px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        padding: 0;
+        width: 100%;
+    }
+
+    nav ul li {
+        margin: 10px 0;
+    }
+
+    .logo {
+        margin-bottom: 15px;
+    }
+
+    main {
+        margin-left: 0;
+        width: 100px;
+    }
+}
+
+
